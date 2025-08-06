@@ -1,5 +1,5 @@
 
-const scriptURL = 'YOUR_APPS_SCRIPT_WEB_APP_URL';
+const scriptURL = 'https://script.google.com/macros/s/AKfycbzNS9nn6SmHCt6vUj-5eoayc27MQHSvDTimDM0iDpxUxZudq_QTLpp9VUrfZMncGnf0/exec';
 
 function searchStudent() {
   const name = document.getElementById('searchInput').value.trim();
