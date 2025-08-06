@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sistem Pembayaran Siswa</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Pembayaran Siswa</h1>
+    <input type="text" id="searchInput" placeholder="Cari nama siswa..." />
+    <button onclick="searchStudent()">Cari</button>
+
+    <div id="paymentHistory" style="margin-top: 20px;"></div>
+
+    <div id="paymentForm" style="display: none; margin-top: 20px;">
+      <h3>Tambah Pembayaran</h3>
+      <label>Jenis Pembayaran:
+        <select id="paymentType">
+          <option value="LKS">LKS</option>
+          <option value="SPP">SPP</option>
+          <option value="Daftar Ulang">Daftar Ulang</option>
+        </select>
+      </label><br/>
+      <label>Jumlah (Rp): <input type="number" id="amount" /></label><br/>
+      <label>Tanggal: <input type="date" id="date" /></label><br/>
+      <button onclick="addPayment()">Simpan</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
